@@ -1,0 +1,60 @@
+# Albums
+
+<img width="640" height="360" alt="Albums" src="https://github.com/user-attachments/assets/824dbc36-4eea-42a1-a0c5-1b37d5b4c7f1" />
+
+Albums are collections of songs, such as Volume Alpha or Chaos Cubed. Albums include both Tracks and Discs, listed separately.
+
+Every Album can be viewed and toggled, and its individual tracks can also be played directly, toggled or added to your playlist queue.
+
+Discs work much like tracks, however they require you to have the respective disc in your inventory (if client-only) or used in a jukebox once (if installed on a server) if you're in survival.
+
+### Album Format
+
+Albums are stored in `assets/[namespace]/albums`, in either a resource pack or mod, and are purely client-side.
+
+`name` - can be a literal or translatable name for the album
+
+`icon` - an optional, direct path to an album icon. If not provided, defaults to the vanilla fallback icon
+
+`tracks` - a list of strings that represent the path to an individual sound file. All tracks are assumed to be under the same namespace as the album
+
+`discs` - a list of strings that represent the path to a jukebox identifier. All tracks are assumed to be under the same namespace as the album
+
+You do not need to provide translation strings for each Album track or disc - these are fetched automatically from the vanilla "now playing" popup translations or jukebox information, so no additional work is required.
+
+Full example of an album `assets/minecraft/albums/volume_alpha.json`
+
+```
+{
+  "name": {
+    "translate": "album.minecraft.volume_alpha"
+  },
+  "icon": "music_and_melody:textures/album/volume_alpha.png",
+  "tracks": [
+    "music/game/clark",
+    "music/game/danny",
+    "music/game/dry_hands",
+    "music/game/haggstrom",
+    "music/game/key",
+    "music/game/living_mice",
+    "music/game/mice_on_venus",
+    "music/game/minecraft",
+    "music/game/oxygene",
+    "music/game/subwoofer_lullaby",
+    "music/game/sweden",
+    "music/game/wet_hands"
+  ],
+  "discs": [
+    "13",
+    "cat"
+  ]
+}
+```
+
+### Config Album
+
+Albums cannot be created in-game, as Playlists make doing so redundant. However, if you're a player or modpack developer who would like to easily drag-and-drop custom audio files to be used with Music and Melody, without the hassle of creating a resource pack, you can simply drop any .ogg files in config/music_and_melody/album, which will populate in game in a new, Custom Album.
+
+Config-Album tracks use the namespace of `config:album/[trackname]`
+
+Any discs registered by other mods, which are not assigned an album, will populate the disc section of the Config-Album
