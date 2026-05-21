@@ -8,7 +8,7 @@ And that's the second concept - saved playlists. You can share your playlists wi
 
 Only config-stored playlists can be deleted, and these are favourited automatically. Albums and resource-pack-loaded playlists, however, can be favourited at your leisure, allowing you to easily separate built-in music you're not interested in from that which you are.
 
-### Creating Playlists (in-game)
+### Creating Playlists
 
 The first way of saving a playlist (whether to use yourself, or to include in a resource pack), is in-game. You simply save your current queue, and the json-formatted file is created for you in your config folder. Here, you can provide a name, which will show in-game, an icon path, which references a png if you'd like a custom playlist icon, and the file path, which is chosen automatically if not specified.
 
