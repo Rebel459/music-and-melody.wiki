@@ -14,7 +14,7 @@ The first way of saving a playlist (whether to use yourself, or to include in a 
 
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/55fe199a-4eac-4978-8f53-6c2c862a8de5" />
 
-### Playlist Format (advanced)
+### Playlist Format
 
 Perhaps you're a resource-pack or mod developer, or perhaps you're just a user or modpacker who prefers to make your files directly. Either way, creating a playlist via json is relatively simple, and has a couple extra features for developers.
 
