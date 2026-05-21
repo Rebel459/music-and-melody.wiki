@@ -12,10 +12,47 @@ The first way of saving a playlist (whether to use yourself, or to include in a 
 
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/55fe199a-4eac-4978-8f53-6c2c862a8de5" />
 
-### Playlist Format
+### Playlist Format (advanced)
 
 Perhaps you're a resource-pack or mod developer, or perhaps you're just a user or modpacker who prefers to make your files directly. Either way, creating a playlist via json is relatively simple, and has a couple extra features for developers.
 
-`name` - provide a direct name, or a translation key
+`name` - (required) provide a direct name, or a translation key
 
 `icon` - (optional) a path to an icon png file
+
+`entries` - (required) list of playlist entries, which each consist of a namespace, and a list of relative tack / disc paths
+
+`entries.namespace` - (required) the namespace of tracks and discs provided as the entry
+
+`entries.tracks` - (optional) list of sound paths, relative to the namespace
+
+`entries.discs` - (optional) list of jukebox record paths, relative to the namespace
+
+`dependencies` - (optional) a list of mod ids. The playlist is only loaded if all mods are present
+
+`hidden` - (optional) a boolean. If true, the playlist does not appear in the Albums screen. Useful if you're a developer who has made some playlists you only want used in your Events
+
+Full example playlist `assets/music_and_melody/playlists/presets/c418/creative.json`
+
+```
+{
+  "name": {
+    "text": "C418 - Overworld"
+  },
+  "icon": "minecraft:textures/misc/unknown_pack.png",
+  "entries": [
+    {
+      "namespace": "minecraft",
+      "tracks": [
+        "music/game/creative/aria_math",
+        "music/game/creative/biome_fest",
+        "music/game/creative/blind_spots",
+        "music/game/creative/dreiton",
+        "music/game/creative/haunt_muskie",
+        "music/game/creative/taswell"
+      ]
+    }
+  ],
+  "hidden": true
+}
+```
