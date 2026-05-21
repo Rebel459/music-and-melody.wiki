@@ -4,7 +4,7 @@ Events, like (almost) everything else, are fully client-side. They let you deter
 
 If you're just a user with no interest in making your own events, fear not! The Event browser allows you to quickly scroll through a variety of built-in events, which you can enable or disable at your leisure, such as structure-specific music or a classic soundtrack mode. All events, whether added by Music and Melody, your config (`config/music_and_melody/events`) or by other pack developers will appear here, and can be viewed and toggled.
 
-### Creating Events (in-game)
+### Creating Events
 
 Events, like everything else, can be made fully in-game. First, create a new event from the browser.
 
