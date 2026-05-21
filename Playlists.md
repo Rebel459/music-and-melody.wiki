@@ -11,3 +11,11 @@ Only config-stored playlists can be deleted, and these are favourited automatica
 The first way of saving a playlist (whether to use yourself, or to include in a resource pack), is in-game. You simply save your current queue, and the json-formatted file is created for you in your config folder. Here, you can provide a name, which will show in-game, an icon path, which references a png if you'd like a custom playlist icon, and the file path, which is chosen automatically if not specified.
 
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/55fe199a-4eac-4978-8f53-6c2c862a8de5" />
+
+### Playlist Format
+
+Perhaps you're a resource-pack or mod developer, or perhaps you're just a user or modpacker who prefers to make your files directly. Either way, creating a playlist via json is relatively simple, and has a couple extra features for developers.
+
+`name` - provide a direct name, or a translation key
+
+`icon` - (optional) a path to an icon png file
