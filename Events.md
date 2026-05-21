@@ -52,7 +52,7 @@ eg `biome_tag=minecraft:is_forest` checks if the player is in a biome containing
 
 _Note: this is the only event that requires Music and Melody to be installed on the server. It is otherwise client-side, but it needs a server installation to receive current structure information._
 
-eg `structure=minecraft:stronghold` checks if the player is in the provided strictire
+eg `structure=minecraft:stronghold` checks if the player is in the provided structure
 
 eg `structure_tag=minecraft:village` checks if the player is in a structure containing the provided tag
 
