@@ -1,5 +1,3 @@
-# Albums
-
 <img width="640" height="360" alt="Albums" src="https://github.com/user-attachments/assets/824dbc36-4eea-42a1-a0c5-1b37d5b4c7f1" />
 
 Albums are collections of songs, such as Volume Alpha or Chaos Cubed. Albums include both Tracks and Discs, listed separately.
