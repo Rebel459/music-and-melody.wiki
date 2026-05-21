@@ -58,3 +58,5 @@ Albums cannot be created in-game, as Playlists make doing so redundant. However,
 Config-Album tracks use the namespace of `config:album/[trackname]`
 
 Any discs registered by other mods, which are not assigned an album, will populate the disc section of the Config-Album
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/1aa53391-3177-4336-b22a-42483d6b6092" />
