@@ -49,6 +49,27 @@ Full example of an album `assets/minecraft/albums/volume_alpha.json`
 }
 ```
 
+**Advanced**
+
+There are additional JSON features to control tracks and discs, but these should only be used where it makes sense. You can expand an individual track or disc string like below:
+
+```
+    // stops users from being able to disable the track. 
+    // Should only be used if the track is isolated to a specific Event, like for structure music
+    {
+      "track": "music/misc/threshold",
+      "enabled": true
+    }
+```
+
+```
+    // makes the disc always unlocked, regardless of whether a survival player has actually unlocked it
+    {
+      "disc": "cat",
+      "unlocked": true
+    }
+```
+
 ### Config Album
 
 Albums cannot be created in-game, as Playlists make doing so redundant. However, if you're a player or modpack developer who would like to easily drag-and-drop custom audio files to be used with Music and Melody, without the hassle of creating a resource pack, you can simply drop any .ogg files in config/music_and_melody/album, which will populate in game in a new, Custom Album.
