@@ -10,13 +10,13 @@ Discs work much like tracks, however they require you to have the respective dis
 
 Albums are stored in `assets/[namespace]/albums`, in either a resource pack or mod, and are purely client-side.
 
-`name` - can be a literal or translatable name for the album
+`name` - (required) can be a literal or translatable name for the album
 
-`icon` - an optional, direct path to an album icon. If not provided, defaults to the vanilla fallback icon
+`icon` - (optional) a direct path to an album icon. If not provided, defaults to the vanilla fallback icon
 
-`tracks` - a list of strings that represent the path to an individual sound file. All tracks are assumed to be under the same namespace as the album
+`tracks` - (optional) a list of strings that represent the path to an individual sound file. All tracks are assumed to be under the same namespace as the album
 
-`discs` - a list of strings that represent the path to a jukebox identifier. All tracks are assumed to be under the same namespace as the album
+`discs` - (optional) a list of strings that represent the path to a jukebox identifier. All tracks are assumed to be under the same namespace as the album
 
 You do not need to provide translation strings for each Album track or disc - these are fetched automatically from the vanilla "now playing" popup translations or jukebox information, so no additional work is required.
 
