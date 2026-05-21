@@ -2,6 +2,8 @@
 
 Playlists refer to two things in Music and Melody. Firstly, we have the playlist (shown above), which players can use to play their preferred music whenever they wish, by browsing and queuing tracks from the Albums page. Playlists can be saved in-game, which generates a playlist file stored in `config/music_and_melody/playlists` and adds that custom playlist to the Albums menu to be loaded later - because yes, you can load entire playlists or albums into your queue any time!
 
+Note: playlists stored in the config folder are used through the namespace `config/playlists/file_name.json`
+
 And that's the second concept - saved playlists. You can share your playlists with others by loading them through the config folder, but developers are also able to provide built-in playlists through `assets/[namespace]/playlists`. 
 
 Only config-stored playlists can be deleted, and these are favourited automatically. Albums and resource-pack-loaded playlists, however, can be favourited at your leisure, allowing you to easily separate built-in music you're not interested in from that which you are.
