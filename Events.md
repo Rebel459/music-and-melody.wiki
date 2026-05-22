@@ -128,13 +128,15 @@ eg `not=[game_mode=creative]` passes only if the included conditions fail
 
 Events can be stored by resource pack and mod devs in `assets/[namespace]/events`. Seeing as all conditions are already documented above, I'll assume you know what you're doing with Events past this point.
 
-`name` - direct or translation name string
+`name` - (required) direct or translation name string
 
-`description` - same as name, for tooltips
+`description` - (optional) same as name, for tooltips
 
-`entries` - a list of entries, which include a `category`, `music`, `conditions`, `priority` and `weight`
+`entries` - (required) a list of entries, which include a `category`, `music`, `conditions`, `priority` and `weight`
 
-`default` - can be either "enabled" or "disabled. Exclusive to json editing, this can be useful if you want an Event to be disabled by default when loaded by players
+`dependencies` - (optional) a list of mod ids. The playlist is only loaded if all mods are present
+
+`default` - (optional) can be either "enabled" or "disabled. Exclusive to json editing, this can be useful if you want an Event to be disabled by default when loaded by players
 
 For details on `entries`, you should check above, which goes through what everything does. If you want an example of how it translates to JSON, just look at the below example `assets/music_and_melody/events/presets/c418_only.json`
 
