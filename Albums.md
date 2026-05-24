@@ -1,4 +1,4 @@
-<img width="640" height="360" alt="Albums" src="https://github.com/user-attachments/assets/824dbc36-4eea-42a1-a0c5-1b37d5b4c7f1" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/bd07f360-336c-4b4a-9172-289bb201ae5b" />
 
 Albums are collections of songs, such as Volume Alpha or Chaos Cubed. Albums include both Tracks and Discs, listed separately.
 
@@ -87,4 +87,4 @@ Config-Album tracks use the namespace of `config:album/[trackname]`
 
 Any discs registered by other mods, which are not assigned an album, will populate the disc section of the Config-Album
 
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/1aa53391-3177-4336-b22a-42483d6b6092" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/da698b02-e437-41e6-b999-2c78f8a30ce6" />
