@@ -1,4 +1,4 @@
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/c49b6620-9b34-4bea-8aa5-b4eb5c903cf1" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/058c9979-a453-47f1-9403-7e7094c03b47" />
 
 Events, like (almost) everything else, are fully client-side. They let you determine how and when music should play, using albums, playlists, sound events, jukebox records or direct sounds. Events are incredibly advanced and powerful, to the point that it's feasible (and encouraged) to make entire resource packs that solely use Music and Melody's event system, bypassing vanilla systems entirely.
 
@@ -10,7 +10,7 @@ Events, like everything else, can be made fully in-game. First, create a new eve
 
 You can specify a name, a description (appears when hovered in the menu, to tell others what it does at a glance) and a file name, though only the name is required to be filled out.
 
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/81894c8f-51cb-4fb5-8455-13f5ba47e6eb" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/b9456740-722e-4ae2-a7cb-fb6896ff2e5d" />
 
 After you create an event file, you now get to create as many individual events as you'd like within it. These contain your music to play and conditions to play it, the latter of which we'll go into further below.
 
@@ -36,7 +36,7 @@ Conditions (default: NA)
 
 The conditions box automatically expands when you reach the end, and you can hit the Expand button to browse all event entries in full-screen, so don't worry about information getting crammed!
 
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/4debf663-ed55-42b1-832a-5b4fb8f6b2e2" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/1c891875-3f23-4066-9ada-1bec9a9d2690" />
 
 ### Conditions
 
@@ -106,7 +106,7 @@ eg `above_y=50` checks if the player is above a given y-level
 
 **Random Chance**
 
-eg `random_chance=50` a value (0-100) that acts as a percentage chance to succeed
+eg `random_chance=0.5` a float value (0-1) that acts as a percentage chance to succeed
 
 **Mod Loaded**
 
@@ -155,20 +155,20 @@ For details on `entries`, you should check above, which goes through what everyt
         },
         {
           "type": "not",
-          "conditions": [
+          "value": [
             {
               "type": "any_of",
-              "conditions": [
+              "value": [
                 {
                   "type": "all_of",
-                  "conditions": [
+                  "value": [
                     {
                       "type": "event",
                       "value": "under_water"
                     },
                     {
                       "type": "any_of",
-                      "conditions": [
+                      "value": [
                         {
                           "type": "biome_tag",
                           "value": "is_river"
@@ -239,7 +239,7 @@ For details on `entries`, you should check above, which goes through what everyt
         },
         {
           "type": "any_of",
-          "conditions": [
+          "value": [
             {
               "type": "biome_tag",
               "value": "is_river"
