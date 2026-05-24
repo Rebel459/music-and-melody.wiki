@@ -52,4 +52,6 @@ To get a sha256 and file size, you can run the following commands in powershell:
 (Get-FileHash FULL_PATH.zip -Algorithm SHA256).Hash.ToLower()
 ```
 
+The zip you provide is similar to a resource pack, however it does not have a pack.mcmeta or assets root folder. Rather, you should simply have [namespace]/[content] directly, such as `[file-name].zip/[namespace]/[albums]/[album-name].json`
+
 **For a full, functioning example of remote catalogs, check out the [official repo](https://github.com/Rebel459/music-and-melody-remote).**
