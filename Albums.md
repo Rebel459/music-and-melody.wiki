@@ -20,6 +20,8 @@ Albums are stored in `assets/[namespace]/albums`, in either a resource pack or m
 
 You do not need to provide translation strings for each Album track or disc - these are fetched automatically from the vanilla "now playing" popup translations or jukebox information, so no additional work is required.
 
+If no translation files are found, the exact name of the song file, minus the .ogg suffix, will be used. Music and Melody has its own internal SafeIdentifier class to properly handle fancy names, so capital letters, punctuation, spaces and all other regular file name characters will work without issue.
+
 Full example of an album `assets/minecraft/albums/volume_alpha.json`
 
 ```
