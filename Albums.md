@@ -57,15 +57,24 @@ There are additional JSON features to control tracks and discs, but these should
     // stops users from being able to disable the track. 
     // Should only be used if the track is isolated to a specific Event, like for structure music
     {
-      "track": "music/misc/threshold",
+      "path": "music/misc/threshold",
       "enabled": true
+    }
+```
+
+```
+    // scans and auto-adds all tracks found in the relative directory 
+    // if you set specific tracks to force-enabled separately to the folder scan, the force-enabled property will take precedence
+    {
+      "path": "music/misc",
+      "folder": true
     }
 ```
 
 ```
     // makes the disc always unlocked, regardless of whether a survival player has actually unlocked it
     {
-      "disc": "cat",
+      "path": "cat",
       "unlocked": true
     }
 ```
