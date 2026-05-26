@@ -1,4 +1,4 @@
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/058c9979-a453-47f1-9403-7e7094c03b47" />
+<img width="640" height="360" alt="Screenshot 2026-05-27 002037" src="https://github.com/user-attachments/assets/6b5b1353-5cb1-4960-8886-6c5c4ae38638" />
 
 Events, like (almost) everything else, are fully client-side. They let you determine how and when music should play, using albums, playlists, sound events, jukebox records or direct sounds. Events are incredibly advanced and powerful, to the point that it's feasible (and encouraged) to make entire resource packs that solely use Music and Melody's event system, bypassing vanilla systems entirely.
 
@@ -39,7 +39,7 @@ Conditions (default: NA)
 
 The conditions box automatically expands when you reach the end, and you can hit the Expand button to browse all event entries in full-screen, so don't worry about information getting crammed!
 
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/1c891875-3f23-4066-9ada-1bec9a9d2690" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/28bfc84f-7efe-4e70-9bcc-394350c093a6" />
 
 ### Conditions
 
