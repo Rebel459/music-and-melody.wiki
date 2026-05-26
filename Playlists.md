@@ -1,4 +1,4 @@
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/36badb64-9289-4b7d-81ba-e48de667bb94" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/e769eaf6-3ef0-4ec6-86ac-a34cf46cb50d" />
 
 Playlists refer to two things in Music and Melody. Firstly, we have the playlist (shown above), which players can use to play their preferred music whenever they wish, by browsing and queuing tracks from the Albums page. Playlists can be saved in-game, which generates a playlist file stored in `config/music_and_melody/playlists` and adds that custom playlist to the Albums menu to be loaded later - because yes, you can load entire playlists or albums into your queue any time!
 
