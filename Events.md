@@ -28,6 +28,9 @@ Priority (default: LOW)
 Sustain (default: ON)
 - determines whether the song should continue playing when the event conditions are no longer met
 
+Constant (default: OFF)
+- whether music should play constantly, regardless of the user's settings
+
 Weight (default: 1)
 - if multiple valid events of the same priority are present, one is randomly selected based on the provided weight
 
@@ -262,7 +265,8 @@ For details on `entries`, you should check above, which goes through what everyt
         }
       ],
       "priority": "high",
-      "sustain": false
+      "sustain": false,
+      "constant": true
     },
     {
       "category": "playlist",
@@ -274,7 +278,8 @@ For details on `entries`, you should check above, which goes through what everyt
         }
       ],
       "priority": "high",
-      "sustain": false
+      "sustain": false,
+      "constant": true
     },
     {
       "category": "playlist",
@@ -285,7 +290,8 @@ For details on `entries`, you should check above, which goes through what everyt
           "value": "menu"
         }
       ],
-      "sustain": false
+      "sustain": false,
+      "constant": true
     }
   ],
   "default": "disabled"
