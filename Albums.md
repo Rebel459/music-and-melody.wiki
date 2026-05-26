@@ -1,4 +1,4 @@
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/718e3335-3469-4e1c-b4cc-64a6ad9f8d76" />
+<img width="640" height="360" alt="Screenshot 2026-05-27 001846" src="https://github.com/user-attachments/assets/272ec780-0444-4657-bac8-9ec688e9fdc7" />
 
 Albums are collections of songs, such as Volume Alpha or Chaos Cubed. Albums include both Tracks and Discs, listed separately.
 
