@@ -45,6 +45,10 @@ The conditions box automatically expands when you reach the end, and you can hit
 
 There are a ton of conditions to use in Music and Melody's events system, so I've documented each one here. This documentation will show you how to use each condition in the format of the in-game menu system, check further below for an example of equivalent generated json.
 
+**Dimension**
+
+eg `dimension=minecraft:overworld` checks if the player is in the specified dimension
+
 **Biome & Biome Tag**
 
 eg `biome=bloom:golden_forest` checks if the player is in the provided biome
