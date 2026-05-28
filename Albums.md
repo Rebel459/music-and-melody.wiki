@@ -56,28 +56,22 @@ Full example of an album `assets/minecraft/albums/volume_alpha.json`
 There are additional JSON features to control tracks and discs, but these should only be used where it makes sense. You can expand an individual track or disc string like below:
 
 ```
-    // stops users from being able to disable the track. 
-    // Should only be used if the track is isolated to a specific Event, like for structure music
     {
-      "path": "music/misc/threshold",
-      "enabled": true
-    }
-```
-
-```
-    // scans and auto-adds all tracks found in the relative directory 
-    // if you set specific tracks to force-enabled separately to the folder scan, the force-enabled property will take precedence
-    {
-      "path": "music/misc",
-      "folder": true
+      "path": "music/misc/threshold", // standard path
+      "enabled": true // stops users from being able to disable the track. ,
+      "folder": true // scans and auto-adds all tracks found in the relative directory
     }
 ```
 
 ```
     // makes the disc always unlocked, regardless of whether a survival player has actually unlocked it
     {
-      "path": "cat",
-      "unlocked": true
+      "path": "cat", // standard path
+      "sound_event": "minecraft:music_disc.cat" // overrides the automatic sound event guess
+      "description": { // overrides the automatic description key guess
+        "translate": "jukebox_song.minecraft.cat"
+      },
+      "unlocked": true // makes the disc always unlocked
     }
 ```
 
