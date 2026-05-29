@@ -4,7 +4,7 @@ Albums are collections of songs, such as Volume Alpha or Chaos Cubed. Albums inc
 
 Every Album can be viewed and toggled, and its individual tracks can also be played directly, toggled or added to your playlist queue.
 
-Discs work much like tracks, however they require you to have the respective disc in your inventory (if client-only) or used in a jukebox once (if installed on a server) if you're in survival.
+Discs work much like tracks, however they require you to have used the respective disc in a Jukebox at least once (when installed on the server w/the server-side config option enabled, else they fallback to being unlocked) if you're in survival.
 
 ### Album Format
 
@@ -70,8 +70,7 @@ There are additional JSON features to control tracks and discs, but these should
       "sound_event": "minecraft:music_disc.cat" // overrides the automatic sound event guess
       "description": { // overrides the automatic description key guess
         "translate": "jukebox_song.minecraft.cat"
-      },
-      "unlocked": true // makes the disc always unlocked
+      }
     }
 ```
 
