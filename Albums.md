@@ -58,16 +58,15 @@ There are additional JSON features to control tracks and discs, but these should
 ```
     {
       "path": "music/misc/threshold", // standard path
-      "enabled": true // stops users from being able to disable the track. ,
+      "enabled": true, // stops users from being able to disable the track
       "folder": true // scans and auto-adds all tracks found in the relative directory
     }
 ```
 
 ```
-    // makes the disc always unlocked, regardless of whether a survival player has actually unlocked it
     {
       "path": "cat", // standard path
-      "sound_event": "minecraft:music_disc.cat" // overrides the automatic sound event guess
+      "sound_event": "minecraft:music_disc.cat", // overrides the automatic sound event guess
       "description": { // overrides the automatic description key guess
         "translate": "jukebox_song.minecraft.cat"
       }
