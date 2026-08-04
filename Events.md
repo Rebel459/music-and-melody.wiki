@@ -97,19 +97,31 @@ eg `below_y=50` checks if the player is below a given y-level
 
 eg `above_y=50` checks if the player is above a given y-level
 
-**Event**
+**Bossbar**
 
-`event=menu` checks if menu music should be playing
+eg `bossbar=entity.minecraft.ender_dragon` checks if the Ender Dragon's bossbar is on the screen
 
-`event=credits` checks if the player is in the credits screen
+**At Least Version**
 
-`event=dragon` checks if the Ender Dragon is present with the player on the main End island
+eg `at_least_version=26.1` checks if the Minecraft version is at or above the specified version
 
-`event=wither` checks if a Wither is near the player
+**Below Version**
 
-`event=end_portal` checks if an End Portal was lit
+eg `below_version=26.2` checks if the Minecraft version is below the specified version
 
-`event=under_water` checks if the player is under water
+**Album Loaded**
+
+eg `album_loaded=music_and_melody:minecraft_dungeons` checks if the specified album is present and not disabled
+
+**Special**
+
+`special=menu` checks if menu music should be playing
+
+`special=credits` checks if the player is in the credits screen
+
+`special=end_portal` checks if an End Portal was lit
+
+`special=under_water` checks if the player is under water
 
 **Random Chance**
 
@@ -170,7 +182,7 @@ For details on `entries`, you should check above, which goes through what everyt
                   "type": "all_of",
                   "value": [
                     {
-                      "type": "event",
+                      "type": "special",
                       "value": "under_water"
                     },
                     {
@@ -241,7 +253,7 @@ For details on `entries`, you should check above, which goes through what everyt
           "value": "overworld"
         },
         {
-          "type": "event",
+          "type": "special",
           "value": "under_water"
         },
         {
@@ -264,8 +276,8 @@ For details on `entries`, you should check above, which goes through what everyt
       "music": "music_and_melody:presets/c418/dragon",
       "conditions": [
         {
-          "type": "event",
-          "value": "dragon"
+          "type": "bossbar",
+          "value": "entity.minecraft.ender_dragon"
         }
       ],
       "priority": "high",
@@ -277,7 +289,7 @@ For details on `entries`, you should check above, which goes through what everyt
       "music": "music_and_melody:presets/c418/credits",
       "conditions": [
         {
-          "type": "event",
+          "type": "special",
           "value": "credits"
         }
       ],
@@ -290,7 +302,7 @@ For details on `entries`, you should check above, which goes through what everyt
       "music": "music_and_melody:presets/c418/menu",
       "conditions": [
         {
-          "type": "event",
+          "type": "special",
           "value": "menu"
         }
       ],
