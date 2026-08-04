@@ -40,7 +40,9 @@ If you're a user, you just need to add the url to where the catalog is hosted in
       "url": "https://github.com/Rebel459/music-and-melody-remote/releases/download/minecraft-dungeons/minecraft-dungeons-1.0.0.zip", // url to a zip file
       "sha256": "0765937d99d8ced7b04f8d6b35dd660068bc526c05687eb8cd09080638a2e7f9", // sha256
       "size": 255378437, // file size
-      "icon": "music_and_melody:textures/album/minecraft_dungeons.png" // icon to be shown prior to installation. Will fallback to the vanilla fallback icon if not present on the client
+      "icon": "music_and_melody:textures/album/minecraft_dungeons.png", // icon to be shown prior to installation. Will fallback to the vanilla fallback icon if not present on the client
+      "min_inclusive": "1.21", // the minimum Minecraft version in which this album should appear for download (optional)
+      "max_exclusive": "1.21" // the Minecraft version below which this album should appear for download within (optional)
     }
   ]
 }
