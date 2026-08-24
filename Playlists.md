@@ -1,22 +1,10 @@
-<img width="640" height="360" alt="Screenshot 2026-05-27 225729" src="https://github.com/user-attachments/assets/7527e441-d5d5-4a8f-9aac-c1e85c3924f5" />
+For information on playing Playlists or managing Custom Playlists, check out the [Guide](https://github.com/Rebel459/music-and-melody/wiki/Guide).
 
-Playlists refer to two things in Music and Melody. Firstly, we have the playlist (shown above), which players can use to play their preferred music whenever they wish, by browsing and queuing tracks from the Albums page. Playlists can be saved in-game, which generates a playlist file stored in `config/music_and_melody/playlists` and adds that custom playlist to the Albums menu to be loaded later - because yes, you can load entire playlists or albums into your queue any time!
-
-Note: playlists stored in the config folder are used through the namespace `config/playlists/file_name.json`
-
-And that's the second concept - saved playlists. You can share your playlists with others by loading them through the config folder, but developers are also able to provide built-in playlists through `assets/[namespace]/playlists`. 
-
-Only config-stored playlists can be deleted, and these are favourited automatically. Albums and resource-pack-loaded playlists, however, can be favourited at your leisure, allowing you to easily separate built-in music you're not interested in from that which you are.
-
-### Creating Playlists
-
-The first way of saving a playlist (whether to use yourself, or to include in a resource pack), is in-game. You simply save your current queue, and the json-formatted file is created for you in your config folder. Here, you can provide a name, which will show in-game, an icon path, which references a png if you'd like a custom playlist icon, and the file path, which is chosen automatically if not specified.
-
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/55fe199a-4eac-4978-8f53-6c2c862a8de5" />
+Playlists are a collection of music tracks provided by Albums or otherwise accessible via identifiers. The easiest way to create your own Playlists, player or developer, is saving one in-game and then checking out the generated json file.
 
 ### Playlist Format
 
-Perhaps you're a resource-pack or mod developer, or perhaps you're just a user or modpacker who prefers to make your files directly. Either way, creating a playlist via json is relatively simple, and has a couple extra features for developers.
+Perhaps you're a resource-pack or mod developer, or perhaps you're just a user or modpacker who prefers to make your files directly. Either way, creating a playlist via json is relatively simple, and has a couple useful bonuses for developers.
 
 `name` - (required) provide a direct name, or a translation key
 
@@ -32,7 +20,9 @@ Perhaps you're a resource-pack or mod developer, or perhaps you're just a user o
 
 `dependencies` - (optional) a list of mod ids. The playlist is only loaded if all mods are present
 
-`hidden` - (optional) a boolean. If true, the playlist does not appear in the Albums screen. Useful if you're a developer who has made some playlists you only want used in your Events
+`hidden` - (optional) a boolean. If true, the playlist does not appear in the Albums screen. Useful if you're a developer who has made some Playlists you only want used in your Events
+
+### Playlist Example
 
 Full example playlist `assets/music_and_melody/playlists/presets/c418/creative.json`
 

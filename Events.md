@@ -1,49 +1,12 @@
-<img width="640" height="360" alt="Screenshot 2026-05-27 002037" src="https://github.com/user-attachments/assets/6b5b1353-5cb1-4960-8886-6c5c4ae38638" />
-
-Events, like (almost) everything else, are fully client-side. They let you determine how and when music should play, using albums, playlists, sound events, jukebox records or direct sounds. Events are incredibly advanced and powerful, to the point that it's feasible (and encouraged) to make entire resource packs that solely use Music and Melody's event system, bypassing vanilla systems entirely.
+Events, like (almost) everything else, are fully client-side. They let you determine how and when music should play, using Albums, Playlists, sound events, jukebox records or direct sounds. Events are incredibly advanced and powerful, to the point that it's feasible (and encouraged) to make entire resource packs that solely use Music and Melody's event system, bypassing vanilla systems entirely.
 
 If you're just a user with no interest in making your own events, fear not! The Event browser allows you to quickly scroll through a variety of built-in events, which you can enable or disable at your leisure, such as structure-specific music or a classic soundtrack mode. All events, whether added by Music and Melody, your config (`config/music_and_melody/events`) or by other pack developers will appear here, and can be viewed and toggled.
 
-### Creating Events
+<img width="640" height="360" alt="Event Browser" src="https://cdn.modrinth.com/data/dpNZjlVi/images/06b884f43f94c7cfdacf1890e9a00f24e0c1c7fe.png" />
 
-Events, like everything else, can be made fully in-game. First, create a new event from the browser.
+### Event Conditions
 
-You can specify a name, a description (appears when hovered in the menu, to tell others what it does at a glance) and a file name, though only the name is required to be filled out.
-
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/b9456740-722e-4ae2-a7cb-fb6896ff2e5d" />
-
-After you create an event file, you now get to create as many individual events as you'd like within it. These contain your music to play and conditions to play it, the latter of which we'll go into further below.
-
-Type (default: PLAYLIST)
-- ALBUM - the id of an album (eg `minecraft:volume_alpha`)
-- PLAYLIST - the id of a playlist (eg `config/playlists:cool_playlist`)
-- POOL - the id of a sound event pool (eg `minecraft:music.overworld.forest`)
-- TRACK - the id of a sound (eg `music_and_melody:music/overworld/alpha`)
-- DISC - the id of a jukebox record (eg `minecraft:pigstep`)
-
-Priority (default: LOW)
-- higher priority events take precedence over lower priority ones, fade-swapping them
-- vanilla music is considered LOW priority
-
-Sustain (default: ON)
-- determines whether the song should continue playing when the event conditions are no longer met
-
-Constant (default: OFF)
-- whether music should play constantly, regardless of the user's settings
-
-Weight (default: 1)
-- if multiple valid events of the same priority are present, one is randomly selected based on the provided weight
-
-Conditions (default: NA)
-- eg `time=day, weather=clear, any_of=[biome_tag=is_forest, biome=plains]`
-
-The conditions box automatically expands when you reach the end, and you can hit the Expand button to browse all event entries in full-screen, so don't worry about information getting crammed!
-
-<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/28bfc84f-7efe-4e70-9bcc-394350c093a6" />
-
-### Conditions
-
-There are a ton of conditions to use in Music and Melody's events system, so I've documented each one here. This documentation will show you how to use each condition in the format of the in-game menu system, check further below for an example of equivalent generated json.
+There are a ton of conditions to use in Music and Melody's Event system, so I've documented each one here. This documentation will show you how to use each condition in the format of the in-game menu system, check further below for an example of equivalent generated json (and how to actually make Events in-game).
 
 **Dimension**
 
@@ -91,19 +54,35 @@ eg `structure_tag=minecraft:village` checks if the player is in a structure cont
 
 `game_mode=spectator` checks if the player is a spectator
 
-**Below Y & Above Y**
+**Below Y**
 
 eg `below_y=50` checks if the player is below a given y-level
 
-eg `above_y=50` checks if the player is above a given y-level
+**PvE Score & PvP Score**
+
+eg `pve_score=15` checks if the PvE score reached above a given value and has yet to return to zero. Must be within 1-100
+
+What is PvE score?
+- increases by 1 every second when a hostile mob is following you, or 2 if you're hurt
+- increases by 2 every time you are attacked by a hostile, or attack a hostile (and instantly sets your score to 10 if it wasn't at least that already)
+- decreases by 8 every second that you are not being tracked by a hostile, or 4 if you're hurt
+
+eg `pvp_score=25` checks if the PvP score reached above a given value and has yet to return to zero. Must be within 1-100
+
+What is PvP score?
+- if your PvP score is already at least 25 and a nearby player can see you, increases by 1 every second, or 2 if you're hurt. This passive increase stops if you haven't been hurt by a player for 30 consecutive seconds
+- increases by 10 every time you hurt, or are hurt by a player
+- decreases by 4 every second, or 2 if you're hurt, provided you either haven't been within range of a player for 5 seconds or been hurt by a player for 30 seconds
 
 **Bossbar**
 
 eg `bossbar=entity.minecraft.ender_dragon` checks if the Ender Dragon's bossbar is on the screen
 
-**At Least Version**
+**Ridden Entity & Ridden Entity Tag**
 
-eg `at_least_version=26.1` checks if the Minecraft version is at or above the specified version
+eg `ridden_entity=minecraft:horse` checks if you are riding the specified entity
+
+eg `ridden_entity_tag=minecraft:can_equip_saddle` checks if you are riding any entity from the specified tag
 
 **Below Version**
 
@@ -143,6 +122,46 @@ eg `any_of=[time=day, weather=clear]` wraps other conditions, passing if any suc
 
 eg `not=[game_mode=creative]` passes only if the included conditions fail
 
+### Creating Events
+
+Events, like everything else, can be made fully in-game. First, create a new event from the browser.
+
+You can specify a name, a description (appears when hovered in the menu, to tell others what it does at a glance), an icon and a file name, though only the name is required to be filled out.
+
+After you create an event file, you now get to create as many individual events as you'd like within it. These contain your music to play and conditions to play it, the latter of which we'll go into further below.
+
+<img width="640" height="360" alt="Event Editor" src="https://cdn.modrinth.com/data/dpNZjlVi/images/0b2f13ecf2f047b7fbd32008c86b8825a676ec8b.png" />
+
+Type (default: PLAYLIST)
+- ALBUM - the id of an album (eg `minecraft:volume_alpha`)
+- PLAYLIST - the id of a playlist (eg `config:cool_playlist`)
+- POOL - the id of a sound event pool (eg `minecraft:music.overworld.forest`)
+- TRACK - the id of a sound (eg `music_and_melody:music/overworld/alpha`)
+- DISC - the id of a jukebox record (eg `minecraft:pigstep`)
+
+Priority (default: LOW)
+- higher priority events take precedence over lower priority ones
+- vanilla `music.game` is considered below even VERY_LOW
+- vanilla `music.creative` is considered between LOW and MEDIUM
+- other vanilla music is considered between VERY_LOW and LOW
+
+Replace (default: OFF)
+- if enabled and this music is higher priority than the currently-selected music, a fade-out + fade-in to this Event's music begins immediately
+
+Sustain (default: ON)
+- determines whether the song should continue playing when the event conditions are no longer met
+
+Constant (default: OFF)
+- whether music should play constantly, regardless of the user's settings
+
+Weight (default: 1)
+- if multiple valid events of the same priority are present, one is randomly selected based on the provided weight
+
+Conditions (default: NA)
+- eg `time=day, weather=clear, any_of=[biome_tag=is_forest, biome=plains]`
+
+The conditions box automatically expands when you reach the end, and you can hit the Expand button to browse all event entries in full-screen, so don't worry about information getting crammed!
+
 ### Event Format
 
 Events can be stored by resource pack and mod devs in `assets/[namespace]/events`. Seeing as all conditions are already documented above, I'll assume you know what you're doing with Events past this point.
@@ -155,7 +174,7 @@ Events can be stored by resource pack and mod devs in `assets/[namespace]/events
 
 `dependencies` - (optional) a list of mod ids. The playlist is only loaded if all mods are present
 
-`default` - (optional) can be either "enabled" or "disabled. Exclusive to json editing, this can be useful if you want an Event to be disabled by default when loaded by players
+`default` - (optional) can be either "enabled" or "disabled. Exclusive to json editing, this is useful if you want an Event to be disabled by default when loaded by players
 
 For details on `entries`, you should check above, which goes through what everything does. If you want an example of how it translates to JSON, just look at the below example `assets/music_and_melody/events/presets/c418_only.json`
 
