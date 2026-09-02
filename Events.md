@@ -84,6 +84,18 @@ eg `ridden_entity=minecraft:horse` checks if you are riding the specified entity
 
 eg `ridden_entity_tag=minecraft:can_equip_saddle` checks if you are riding any entity from the specified tag
 
+**Player**
+
+`player=under_water` checks if the player is underwater, like vanilla aquatic music does
+
+`player=under_ground` checks if the player is not exposed to sky lighting
+
+`player=in_rain` checks if the player is out in the rain
+
+`player=gliding` checks if the player is "fall flying"
+
+`player=on_rails` checks if the player is riding on minecart tracks
+
 **Below Version**
 
 eg `below_version=26.2` checks if the Minecraft version is below the specified version
@@ -98,9 +110,7 @@ eg `album_loaded=music_and_melody:minecraft_dungeons` checks if the specified al
 
 `special=credits` checks if the player is in the credits screen
 
-`special=end_portal` checks if an End Portal was lit
-
-`special=under_water` checks if the player is under water
+`special=end_portal_lit` checks if an End Portal was lit
 
 **Random Chance**
 
