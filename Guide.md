@@ -49,7 +49,7 @@ If you'd like to save, update or clear your playlist, there are 3 buttons at the
 
 Save allows you to add your playlist to the browser, and store it in config/music_and_melody/playlists/. Replace allows you to select an existing Playlist to update, and clear simply wipes your current Custom Playlist.
 
-<img width="640" height="360" alt="New Album" src="https://cdn.modrinth.com/data/dpNZjlVi/images/d4c0594ccb32dac20d7dc216c69dc495a8e816ce.png" />
+<img width="640" height="360" alt="Save Playlist" src="https://cdn.modrinth.com/data/dpNZjlVi/images/c3acc281c6b1950ba3fe514c9094cf6a21b5c1f4.png" />
 
 A saved custom playlist has the identifier `config:[playlist_name]`
 
