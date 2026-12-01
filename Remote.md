@@ -24,13 +24,16 @@ If you're a user, you just need to add the url to where the catalog is hosted vi
       "description": "Full base Minecraft Dungeons OST", // description shown on the About page
       "version": "1.0.0", // version tracking, increment this when releasing a new version
       "url": "https://github.com/Rebel459/music-and-melody-remote/releases/download/minecraft-dungeons/minecraft-dungeons-1.0.0.zip", // url to a zip file
-      "sha256": "0765937d99d8ced7b04f8d6b35dd660068bc526c05687eb8cd09080638a2e7f9", // sha256
-      "size": 255378437, // file size
+      "download_size": "100", // the download size, in MB. Required and must be roughly near the real size else will be rejected by the client
+      "install_size": "100", // the expected size when extracted after installation, in MB. Must be roughly near the real size else will be rejected by the client
       "icon": "music_and_melody:textures/album/minecraft_dungeons.png", // icon to be shown prior to installation. Identifiers and URLs are supported. Will fallback to the vanilla fallback icon if not present on the client
       "tags: ["album"], // content tags - at least one must be present, but you can have multiple. Can be "album", "theme", "event" or "playlist"
       "dependencies: ["mod_id"], // stops your content being installed if the client does not have the required mods
       "show_from_version": "1.21", // the minimum Minecraft version in which this album should appear for download (optional)
-      "show_below_version": "26.1" // the Minecraft version below which this album should appear for download within (optional)
+      "show_below_version": "26.1", // the Minecraft version below which this album should appear for download within (optional)
+      // LEGACY FIELDS
+      "sha256": "0765937d99d8ced7b04f8d6b35dd660068bc526c05687eb8cd09080638a2e7f9", // sha256, required on 1.21.x versions
+      "size": 255378437, // file size in bytes, required on 1.21.x versions
     }
   ]
 }
