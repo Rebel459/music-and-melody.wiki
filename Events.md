@@ -96,6 +96,14 @@ eg `ridden_entity_tag=minecraft:can_equip_saddle` checks if you are riding any e
 
 `player=on_rails` checks if the player is riding on minecart tracks
 
+**Difficulty**
+
+eg `difficulty=normal` can be either `peaceful`, `easy`, `normal` or `hard`. Checks for the world difficulty
+
+**Near Position**
+
+eg `near_position="0, 0, 100"` checks if you are within a radius of a position in the world. Provided as `"[x], [z], [radius]"`
+
 **Below Version**
 
 eg `below_version=26.2` checks if the Minecraft version is below the specified version
@@ -111,6 +119,8 @@ eg `album_loaded=music_and_melody:minecraft_dungeons` checks if the specified al
 `special=credits` checks if the player is in the credits screen
 
 `special=end_portal_lit` checks if an End Portal was lit
+
+`special=hardcore` checks if the world is in Hardcore
 
 **Random Chance**
 
